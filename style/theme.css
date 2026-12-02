@@ -1,0 +1,282 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;300;400;500;600;700&family=Raleway:wght@100;300;400;500;600;700&display=swap');
+
+/* Local brand font */
+@font-face {
+  font-family: 'Dune_Rise';
+  src: url('./fonts/Dune_Rise.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* Design tokens */
+:root {
+  --success: #4caf50;
+  --error: #d32f2f;
+  --sale: #c71585;
+  --table-header: #ffe0ef;
+
+  --body-gradient: linear-gradient(135deg, #fff5f9 0%, #ffe0ef 100%);
+  --header-gradient: linear-gradient(135deg, rgba(255, 105, 180, .97) 0%, rgba(199, 21, 133, .97) 100%);
+  --footer-gradient: linear-gradient(135deg, #ff69b4 0%, #c71585 100%);
+  --btn-gradient: linear-gradient(135deg, #c71585, #ff69b4);
+  --about-gradient: linear-gradient(135deg, #fff5f9 0%, #ffd6e8 100%);
+  --facts-gradient: linear-gradient(135deg, #ffe0ef 0%, #ffb6d5 100%);
+  --explore-gradient: linear-gradient(135deg, #fff0f6 0%, #ffc0cb 100%);
+
+  --radius-card: 20px;
+  --radius-btn: 50px;
+  --radius-img: 15px;
+  --radius-input: 5px;
+
+  --shadow-card: 0 10px 30px rgba(199, 21, 133, .10);
+  --shadow-card-hover: 0 15px 40px rgba(199, 21, 133, .20);
+  --shadow-btn: 0 8px 25px rgba(255, 105, 180, .35);
+  --shadow-btn-hover: 0 12px 35px rgba(255, 105, 180, .50);
+  --shadow-header: 0 4px 20px rgba(199, 21, 133, .15);
+  --shadow-footer: 0 -5px 20px rgba(199, 21, 133, .15);
+
+  --t: .3s;
+  --ease: ease-in-out;
+}
+
+/* Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Raleway', 'Montserrat', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--body-gradient);
+  background-attachment: fixed;
+  color: rgb(var(--dark));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Header + navigation */
+header {
+  background: var(--header-gradient);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-header);
+}
+
+header nav a,
+nav a {
+  position: relative;
+  text-decoration: none;
+  transition: color var(--t) var(--ease), transform var(--t) var(--ease);
+}
+
+/* Underline animation */
+header nav a::after,
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, #ffffff, #ffe0ef);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--t) var(--ease);
+}
+
+header nav a:hover::after,
+nav a:hover::after,
+header nav a:focus-visible::after,
+nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Buttons */
+button,
+input[type="button"],
+input[type="submit"],
+.btn,
+a.button,
+a.home_button {
+  background: var(--btn-gradient);
+  border-radius: var(--radius-btn);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: var(--shadow-btn);
+  transition: transform var(--t) var(--ease), box-shadow var(--t) var(--ease), filter var(--t) var(--ease);
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+.btn:hover,
+a.button:hover,
+a.home_button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: var(--shadow-btn-hover);
+}
+
+button:focus-visible,
+input[type="button"]:focus-visible,
+input[type="submit"]:focus-visible,
+a.button:focus-visible,
+a.home_button:focus-visible {
+  outline: 2px solid #ff69b4;
+  outline-offset: 2px;
+}
+
+/* Cards */
+.card,
+.product,
+.products,
+.item,
+.cart-item,
+.exploreUsBox,
+.facts,
+.whatsNew,
+.globalBrand,
+.container > div,
+.container .product,
+.home_container,
+.account,
+.accountAdmin {
+  background: rgba(255, 255, 255, .96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--t) var(--ease), box-shadow var(--t) var(--ease);
+  color: rgb(var(--dark));
+}
+
+.card:hover,
+.product:hover,
+.exploreUsBox:hover,
+.whatsNew:hover,
+.globalBrand:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Images */
+img {
+  border-radius: var(--radius-img);
+  max-width: 100%;
+  height: auto;
+}
+
+/* Product images */
+.card_img img,
+.product img,
+.product .card_img img,
+.item img,
+.slider img {
+  object-fit: contain;
+}
+
+/* Forms */
+input,
+select,
+textarea {
+  border-radius: var(--radius-input);
+  transition: border-color var(--t) var(--ease), box-shadow var(--t) var(--ease);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #ff69b4;
+  box-shadow: 0 0 0 4px rgba(255, 105, 180, .20);
+  outline: none;
+}
+
+.error,
+.error-message,
+.input-error {
+  color: var(--error);
+}
+
+.success,
+.success-message {
+  color: var(--success);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  background: var(--table-header);
+  color: #4a2638;
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(255, 105, 180, .05);
+}
+
+th,
+td {
+  border: 1px solid rgba(199, 21, 133, .12);
+}
+
+/* Hero */
+.hero,
+.bgfoto {
+  text-shadow: 2px 2px 4px rgba(74, 38, 56, .3);
+}
+
+/* Footer */
+footer {
+  background: var(--footer-gradient);
+  box-shadow: var(--shadow-footer);
+}
+
+/* Page section gradients */
+body.about_us_body {
+  background: var(--about-gradient);
+  background-attachment: fixed;
+  color: rgb(var(--dark));
+}
+
+.facts {
+  background: var(--facts-gradient);
+}
+
+.exploreUsParent,
+.exploreUs {
+  background: var(--explore-gradient);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header nav a::after,
+  nav a::after {
+    bottom: -4px;
+  }
+
+  button,
+  input[type="button"],
+  input[type="submit"],
+  .btn,
+  a.button,
+  a.home_button {
+    letter-spacing: 0.35px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Tablet */
+}
+
+@media (min-width: 1025px) {
+  /* Desktop */
+}
+    
