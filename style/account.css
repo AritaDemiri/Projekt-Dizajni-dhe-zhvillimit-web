@@ -1,0 +1,303 @@
+
+:root {
+    --mana-pink: #ff69b4;
+    --mana-pink-dark: #c71585;
+    --mana-pink-light: #fff0f7;
+    --mana-pink-soft: #ffe0ef;
+    --mana-text: #3d2633;
+    --mana-muted: #765b6a;
+    --mana-white: #ffffff;
+    --mana-border: #f3b5d2;
+    --mana-shadow: 0 8px 24px rgba(199, 21, 133, 0.10);
+}
+
+main {
+    width: min(1100px, 92%);
+    margin: 45px auto 65px;
+    color: var(--mana-text);
+    font-family: 'Raleway', sans-serif;
+}
+
+main h1,
+main h2,
+main h3 {
+    color: var(--mana-pink-dark);
+    margin-top: 0;
+}
+
+main h1 {
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+    margin-bottom: 22px;
+}
+
+main h2 {
+    font-size: clamp(1.35rem, 3vw, 1.8rem);
+    margin-bottom: 22px;
+}
+
+main h3 {
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+}
+
+
+.account-container,
+.table,
+.container {
+    background: var(--mana-white);
+    border: 1px solid var(--mana-border);
+    border-radius: 18px;
+    padding: clamp(20px, 4vw, 34px);
+    margin-bottom: 30px;
+    box-shadow: var(--mana-shadow);
+}
+
+.account-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.account-container > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--mana-pink-soft);
+}
+
+.user-profile,
+.edit-profile-form {
+    min-width: 0;
+    background: var(--mana-pink-light);
+    border: 1px solid var(--mana-pink-soft);
+    border-radius: 14px;
+    padding: 22px;
+}
+
+ .user-info {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.user-info span,
+.edit-profile-form label {
+    color: var(--mana-text);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.user-info input,
+.edit-profile-form input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 11px 13px;
+    border: 1px solid var(--mana-border);
+    border-radius: 9px;
+    background: var(--mana-white);
+    color: var(--mana-text);
+    font: inherit;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-info input:focus,
+.edit-profile-form input:focus {
+    border-color: var(--mana-pink);
+    box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.17);
+}
+
+.user-info input[readonly] {
+    background: #fff8fb;
+    color: var(--mana-muted);
+}
+
+.edit-profile-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.edit-profile-form label {
+    margin-top: 5px;
+}
+
+/* Buttons */
+.logout-btn,
+.save-profile-btn {
+    display: inline-block;
+    border: 0;
+    border-radius: 25px;
+    padding: 12px 23px;
+    background: var(--mana-pink);
+    color: var(--mana-white);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.logout-btn:hover,
+.save-profile-btn:hover {
+    background: var(--mana-pink-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(199, 21, 133, 0.2);
+}
+
+.logout-btn:focus-visible,
+.save-profile-btn:focus-visible {
+    outline: 3px solid var(--mana-pink-dark);
+    outline-offset: 3px;
+}
+
+.table {
+    overflow-x: auto;
+}
+
+.table h2 {
+    margin-bottom: 18px;
+}
+
+.table table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--mana-border);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--mana-white);
+}
+
+.table th,
+.table td {
+    padding: 14px 16px;
+    border: 1px solid var(--mana-border);
+    text-align: left;
+    white-space: nowrap;
+}
+
+.table th {
+    background: var(--mana-pink);
+    color: var(--mana-white);
+    font-weight: 700;
+}
+
+.table tbody tr:nth-child(even) {
+    background: var(--mana-pink-light);
+}
+
+.table tbody tr:hover {
+    background: var(--mana-pink-soft);
+}
+
+.table td a {
+    color: var(--mana-pink-dark);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.table td a:hover {
+    text-decoration: underline;
+}
+
+
+.container h1 {
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--mana-pink-soft);
+}
+
+#ordersList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+}
+
+#ordersList p {
+    margin: 0;
+    padding: 18px;
+    border: 1px solid var(--mana-border);
+    border-left: 5px solid var(--mana-pink);
+    border-radius: 12px;
+    background: var(--mana-pink-light);
+    color: var(--mana-text);
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    main {
+        width: min(94%, 680px);
+        margin-top: 30px;
+    }
+
+    .account-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .account-container > h2 {
+        grid-column: auto;
+    }
+
+    .table th,
+    .table td {
+        padding: 11px 12px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    main {
+        width: 94%;
+        margin: 22px auto 40px;
+    }
+
+    .account-container,
+    .table,
+    .container {
+        padding: 17px;
+        margin-bottom: 20px;
+        border-radius: 14px;
+    }
+
+    .user-profile,
+    .edit-profile-form {
+        padding: 15px;
+    }
+
+    .user-info {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+
+    .user-info input {
+        margin-bottom: 8px;
+    }
+
+    .edit-profile-form input {
+        padding: 10px;
+    }
+
+    .logout-btn,
+    .save-profile-btn {
+        width: 100%;
+    }
+
+    .table {
+        overflow-x: auto;
+    }
+
+    .table table {
+        min-width: 570px;
+    }
+
+    #ordersList {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+ 
