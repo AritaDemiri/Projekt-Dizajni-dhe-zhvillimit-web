@@ -167,7 +167,7 @@ a.home_button:focus-visible {
 /* Images */
 img {
   border-radius: var(--radius-img);
-  max-width: 100%;
+  max-width: 280px;
   height: auto;
 }
 
