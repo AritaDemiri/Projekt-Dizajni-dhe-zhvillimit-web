@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100&family=Raleway&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style/edit.css">
+    <link rel="stylesheet" href="../style/nav.css">
+    <link rel="stylesheet" href="../style/footer.css">
+
+    <title>Mana | Edit User</title>
+</head>
+
+<body id="top">
+
+    <header>
+        <h3 class="logo">MANA</h3>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="#foot">Contact</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+
+        <nav class="login">
+            <a href="signup.html">
+                <svg width="30" height="30" viewBox="0 0 400 400" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M335 343.43H65V300.06C65 254.02 102.33 216.69 148.37 216.69H251.63C297.67 216.69 335 254.02 335 300.06V343.43Z"
+                        stroke="#f5f1ee" stroke-width="15" stroke-miterlimit="10"
+                        stroke-linecap="round" stroke-linejoin="round" />
+
+                    <path
+                        d="M200 186.57C235.899 186.57 265 157.468 265 121.57C265 85.6713 235.899 56.5698 200 56.5698C164.101 56.5698 135 85.6713 135 121.57C135 157.468 164.101 186.57 200 186.57Z"
+                        stroke="#f5f1ee" stroke-width="15" stroke-miterlimit="10"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </a>
+        </nav>
+    </header>
+
+    <a id="back-to-top" href="#top">^</a>
+
+    <main>
+        <div class="main">
+            <div class="forms">
+
+                <input type="checkbox" id="chk" aria-hidden="true">
+
+                <div class="signup">
+                    <form action="accountAdmin.html" method="get">
+
+                        <label for="chk" aria-hidden="true" class="title"
+                            style="margin-top: 10px;">
+                            Edit User
+                        </label>
+
+                        <label for="edit_id" class="contents">ID:</label>
+                        <input type="text" name="edit_id" id="edit_id"
+                            value="1" readonly>
+
+                        <label for="sign_up_user_name" class="contents">
+                            Username:
+                        </label>
+                        <input type="text" name="username"
+                            id="sign_up_user_name"
+                            value="mana_user" required>
+
+                        <label for="sign_up_email" class="contents">
+                            Email:
+                        </label>
+                        <input type="email" name="email"
+                            id="sign_up_email"
+                            value="user@mana.com" required>
+
+                        <label for="sign_up_role" class="contents">
+                            Role:
+                        </label>
+                        <input type="text" name="role"
+                            id="sign_up_role"
+                            value="user" required>
+
+                        <label for="sign_up_password" class="contents">
+                            Password:
+                        </label>
+                        <input type="password" name="password"
+                            id="sign_up_password"
+                            value="password" required>
+
+                        <button class="sign_button" type="submit">
+                            Save
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <hr>
+        <div id="foot" class="foot">
+            <div class="aboutUs">
+                <h2 class="au">About Us</h2>
+                <div class="leftFooter">
+                    <a href="aboutus.html"><p>Who We Are</p></a>
+                    <a href="#"><p>Gift Cards</p></a>
+                    <a href="#"><p>Beauty Tips</p></a>
+                    <a href="#"><p>Advertise With Us</p></a>
+                    <a href="#"><p>Locations</p></a>
+                    <a href="#"><p>Gift Cards</p></a>
+                    <a href="#"><p>Careers</p></a>
+                    <a href="#"><p>Our Beauty Collection</p></a>
+                </div>
+            </div>
+            <div class="costumerService">
+                <h2 class="cs">Costumer Service</h2>
+                <div class="midFooter">
+                    <a href="cart.html"><p>My Orders</p></a>
+                    <a href="account.html"><p>My Account</p></a>
+                    <a href="#"><p>Track My Order</p></a>
+                    <a href="#"><p>Return Policy</p></a>
+                    <a href="#"><p>Help Center</p></a>
+                    <a href="#"><p>Product Recalls</p></a>
+                    <a href="#"><p>Accessibility Statement</p></a>
+                    <a href="#"><p>Quick Help</p></a>
+                </div>
+            </div>
+            <div class="contactUs">
+                <h2 class="cu">Contact Us</h2>
+                <div class="rightFooter">
+                    <h3 style="font-weight: bold;">Customer Service</h3>
+                    <p>Mon - Fri: 8:00 AM - 11:59 PM</p>
+                    <p>Sat: 8:00 AM - 8:00 PM</p>
+                    <p>Sun: 9:00 AM - 6:00 PM</p>
+                    <p>European Time</p>
+                    <h3 style="font-weight: bold;">Shopping Assistance</h3>
+                    <p>Mon - Fri: 8:00 AM - 11:55 PM</p>
+                    <p>Sat: 8:00 AM - 8:00 PM</p>
+                    <p>Sun: 9:00 AM - 6:00 PM</p>
+                    <p>European Time</p>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="socialMedia">
+                    <a href="#"><img src="../assets/image.png" alt="twitter"></a>
+            <a href="#"><img src="../assets/image (3).png" alt="facebook"></a>
+            <a href="#"><img src="../assets/image (2).png" alt="pinterest"></a>
+            <a href="#"><img src="../assets/image (1).png" alt="instagram"></a>
+        </div>
+        <br>
+        <div class="termsOfUse">
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Your Privacy Rights &amp; Choices</a><br>
+        </div>
+        <br>
+        &copy; Mana Beauty. 2026. All rights reserved.
+    </footer>
+</body>
+</html>
+
