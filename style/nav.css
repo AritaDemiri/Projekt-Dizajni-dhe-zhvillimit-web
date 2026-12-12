@@ -113,14 +113,21 @@ nav a:hover::after {
         font-size: 15px;
     }
 
-    nav.login {
-        margin-top: 0;
-    }
+nav.login-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    width: auto;
+}
 
-    nav.login a {
-        min-height: 44px;
-        min-width: 44px;
-    }
+nav.login-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+}
 }
 
 @media (min-width: 769px) and (max-width: 1024px) {
