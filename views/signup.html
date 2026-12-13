@@ -35,27 +35,38 @@
         </nav>
     </header>
     <div class="main">
-        <div class="forms">
-            <input type="checkbox" id="chk" aria-hidden="true">
-            <div class="signup">
-                <form >
-                    <label for="chk" aria-hidden="true" class="title">Create Account</label>
-                    <input type="text" name="username" id="sign_up_user_name" placeholder="Username" required>
-                    <input type="email" name="email" id="sign_up_email" placeholder="Email" required>
-                    <input type="password" name="password" id="sign_up_password" placeholder="Password" required>
-                    <button class="sign_button" type="submit">Create Account</button>
-                </form>
-            </div>
-            <div class="login">
-                <form >
-                    <label for="chk" aria-hidden="true" class="title">Log In</label>
-                    <input type="email" name="email" id="log_in_email" placeholder="Email" required>
-                    <input type="password" name="password" id="log_in_password" placeholder="Password" required>
-                    <button class="sign_button" type="submit">Log In</button>
-                </form>
-            </div>
+    <div class="forms">
+        <div class="signup">
+            <form>
+                <label class="title">Create Account</label>
+
+                <input type="text" name="username"
+                    id="sign_up_user_name"
+                    placeholder="Username" required>
+
+                <input type="email" name="email"
+                    id="sign_up_email"
+                    placeholder="Email" required>
+
+                <input type="password" name="password"
+                    id="sign_up_password"
+                    placeholder="Password" required>
+
+                <button class="sign_button" type="submit">
+                    Create Account
+                </button>
+
+                <p>Already have an account?</p>
+
+               <a href="login.html" class="login_link">
+    <button type="button" class="sign_button">
+        Log In
+    </button>
+</a>
+            </form>
         </div>
     </div>
+</div>
     <footer>
         <hr>
         <div id="foot" class="foot">
